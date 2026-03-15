@@ -4,8 +4,8 @@ Neural Network Copulas for Synthetic Intelligence Test Data
 Preserving Psychometric Properties
 ================================================================================
 
-Repository : https://github.com/[REPOSITORY]/nnc-psychometric
-Authors    : Juyoung Jung, Minho Lee, and Won-Chan Lee
+Repository : https://github.com/Ju-youngJung/Neural-Network-Copula-Synthetic-Data.git
+Developer  : Juyoung Jung
 
 Description
 -----------
